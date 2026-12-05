@@ -4,7 +4,7 @@ Type or photograph an Indian prescription; SameSalt finds the Jan Aushadhi gener
 
 **Live (Infriqa, primary):** https://infriqa-hello-dev.infriqa.ai · ops view: https://infriqa-hello-dev.infriqa.ai/ops
 
-**Demo video (1:51):** https://youtu.be/BnDN4zRfSqE
+**Demo video (1:51):** https://youtu.be/ByRW546WpMk
 
 **Backup host, same image (Fly.io):** https://hk-infriqa-design-build-o.fly.dev · ops: https://hk-infriqa-design-build-o.fly.dev/ops
 
